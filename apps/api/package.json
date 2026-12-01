@@ -1,0 +1,17 @@
+{
+  "name": "@shawlty/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch --env-file=../../.env src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elysia/cors": "catalog:",
+    "@shawlty/contracts": "workspace:*",
+    "@shawlty/database": "workspace:*",
+    "drizzle-orm": "catalog:",
+    "elysia": "catalog:",
+    "zod": "catalog:"
+  }
+}
