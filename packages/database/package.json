@@ -1,0 +1,22 @@
+{
+  "name": "@shawlty/database",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "db:generate": "bun --bun --env-file=../../.env run drizzle-kit generate",
+    "db:migrate": "bun --bun --env-file=../../.env run drizzle-kit migrate",
+    "db:studio": "bun --bun --env-file=../../.env run drizzle-kit studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "drizzle-orm": "catalog:",
+    "postgres": "catalog:"
+  },
+  "devDependencies": {
+    "drizzle-kit": "catalog:",
+    "zod": "catalog:"
+  }
+}
