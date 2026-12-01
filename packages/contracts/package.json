@@ -1,0 +1,16 @@
+{
+  "name": "@shawlty/contracts",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./health": "./src/health.ts",
+    "./users": "./src/users.ts",
+    "./pagination": "./src/pagination.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  }
+}
